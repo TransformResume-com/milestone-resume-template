@@ -10,6 +10,14 @@
 
 A one-page A4 resume for programme and project managers in Singapore and Hong Kong. A programme portfolio table near the top shows budget, team size, duration and outcome for each programme, followed by roles with a date rail, certifications and education. Slate and mint on white, no photo, easy for applicant tracking systems and clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume for programme and project managers in Singapore and Hong Kong.
+
+## Keywords
+
+Milestone resume template, Milestone resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
